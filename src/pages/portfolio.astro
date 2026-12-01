@@ -26,13 +26,29 @@ import '../styles/portfolio-review.css';
   <div class="page-head">
     <p class="eyebrow">Boombox &middot; 2024 - 2025</p>
     <h1>Generative audio tools,<br>players, and overdubbing</h1>
-    <p class="lede">Design and front end work on Boombox, a collaboration platform for musicians. Below are the AI tools built around Boombot, the desktop and mobile audio players, and the overdub feature on the mobile app. Click any image to see it at full size.</p>
+    <p class="lede">Design and front end work for Boombox and other companies. Below are the AI tools built around Boombox's desktop and mobile audio players, the overdub feature on the Boombox mobile app, and a personal project for placing audio stems in a virtual sound stage. Click any image to see it at full size.</p>
   </div>
 
   <!-- 01 -->
-  <section class="section" id="chord-generator">
+  <section class="section" id="soundstage">
     <div class="section-head">
       <span class="section-index">01</span>
+      <h2><a href="https://soundstage.sagebaggott.com/">Soundstage virtual music studio</a></h2>
+      <p class="section-note">3D music studio app which allows the user to place audio stems (represented as their instruments) on the virtual soundstage and move them around, affecting reverb and panning. The type of studio can be changed as well as the amount of reverb. </p>
+    </div>
+    <div class="grid grid--wide">
+      <a class="shot" href="#lb-soundstage-01"><img src="/images/portfolio-review/SoundStage-1.jpg" alt="Soundstage virtual music studio, first screen" loading="lazy" width="3550" height="1918"></a>
+      <a class="shot" href="#lb-soundstage-02"><img src="/images/portfolio-review/SoundStage-2.jpg" alt="Soundstage virtual music studio, second screen" loading="lazy" width="3548" height="1958"></a>
+      <a class="shot" href="#lb-soundstage-03"><img src="/images/portfolio-review/SoundStage-3.jpg" alt="Soundstage virtual music studio, third screen" loading="lazy" width="3554" height="1960"></a>
+      <a class="shot" href="#lb-soundstage-04"><img src="/images/portfolio-review/SoundStage-4.jpg" alt="Soundstage virtual music studio, fourth screen" loading="lazy" width="3564" height="1966"></a>
+      <a class="shot" href="#lb-soundstage-05"><img src="/images/portfolio-review/SoundStage-5.jpg" alt="Soundstage virtual music studio, fifth screen" loading="lazy" width="3568" height="1970"></a>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="section" id="chord-generator">
+    <div class="section-head">
+      <span class="section-index">02</span>
       <h2>Chord generator</h2>
       <p class="section-note">Create a progression from a text prompt, play the chords back in a DAW-style MIDI player with different instruments,
         see an explanation of why the chords were chosen, then refine it in place or export the MIDI.</p>
@@ -46,10 +62,10 @@ import '../styles/portfolio-review.css';
     </div>
   </section>
 
-  <!-- 02 -->
+  <!-- 03 -->
   <section class="section" id="sample-generator">
     <div class="section-head">
-      <span class="section-index">02</span>
+      <span class="section-index">03</span>
       <h2>Sample generator</h2>
       <p class="section-note">Write a prompt, get a usable audio sample out. The wait, the preview, and the keep or discard decision each get their own state.</p>
     </div>
@@ -60,10 +76,10 @@ import '../styles/portfolio-review.css';
     </div>
   </section>
 
-  <!-- 03 -->
+  <!-- 04 -->
   <section class="section" id="stem-splitter">
     <div class="section-head">
-      <span class="section-index">03</span>
+      <span class="section-index">04</span>
       <h2>Stem splitter</h2>
       <p class="section-note">Upload a track, separate it into vocals, drums, bass, and other instruments, then audition the stems all together, or one-by-one. Stems are automatically saved to Boombox's servers.</p>
     </div>
@@ -75,10 +91,10 @@ import '../styles/portfolio-review.css';
     </div>
   </section>
 
-  <!-- 04 -->
+  <!-- 05 -->
   <section class="section" id="stem-splitting-video">
     <div class="section-head">
-      <span class="section-index">04</span>
+      <span class="section-index">05</span>
       <h2>Stem splitting in motion</h2>
       <p class="section-note">The loading state for a job that can run close to a minute. I created different animations of the Boombot that are visible while waiting for audio to generate. This one's my favorite, you can see it's working up a sweat!</p>
     </div>
@@ -87,10 +103,10 @@ import '../styles/portfolio-review.css';
     </div>
   </section>
 
-  <!-- 05 -->
+  <!-- 06 -->
   <section class="section" id="overdub">
     <div class="section-head">
-      <span class="section-index">05</span>
+      <span class="section-index">06</span>
       <h2>Overdub</h2>
       <p class="section-note">Recording a new part onto an existing track in the Boombox mobile app on a phone. Set the start point, record using headphones with mic or
         built-in speaker and mic, audition the mix, remix with different levels and/or latency offset, and finally save the new recording and mix to Boombox or share with a collaborator. <a href="/overdub">Read the deep dive</a>.</p>
@@ -105,10 +121,10 @@ import '../styles/portfolio-review.css';
     </div>
   </section>
 
-  <!-- 06 -->
+  <!-- 07 -->
   <section class="section" id="audio-players">
     <div class="section-head">
-      <span class="section-index">06</span>
+      <span class="section-index">07</span>
       <h2>Audio players</h2>
       <p class="section-note">The desktop audio player is built around the waveform, with versions, timestamped comments, and metadata around it. Using the Wavesurfer.js library,
         we can allow the user to play the audio and create/move/resize a region to add a timestamped comment. All the audio metadata is easily editable in the screen.
@@ -133,7 +149,13 @@ import '../styles/portfolio-review.css';
 
 <!-- shadowboxes -->
 
-<div class="lightbox" id="lb-chord-01"><a class="lightbox__scrim" href="#chord-generator" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-gen-ai-chord-generator-01.jpg" alt="Chord generator, first screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-player-mobile-02" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-02" aria-label="Next image"></a><a class="lightbox__close" href="#chord-generator">Close</a></div>
+<div class="lightbox" id="lb-soundstage-01"><a class="lightbox__scrim" href="#soundstage" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/SoundStage-1.jpg" alt="Soundstage virtual music studio, first screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-player-mobile-02" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-soundstage-02" aria-label="Next image"></a><a class="lightbox__close" href="#soundstage">Close</a></div>
+<div class="lightbox" id="lb-soundstage-02"><a class="lightbox__scrim" href="#soundstage" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/SoundStage-2.jpg" alt="Soundstage virtual music studio, second screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-soundstage-01" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-soundstage-03" aria-label="Next image"></a><a class="lightbox__close" href="#soundstage">Close</a></div>
+<div class="lightbox" id="lb-soundstage-03"><a class="lightbox__scrim" href="#soundstage" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/SoundStage-3.jpg" alt="Soundstage virtual music studio, third screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-soundstage-02" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-soundstage-04" aria-label="Next image"></a><a class="lightbox__close" href="#soundstage">Close</a></div>
+<div class="lightbox" id="lb-soundstage-04"><a class="lightbox__scrim" href="#soundstage" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/SoundStage-4.jpg" alt="Soundstage virtual music studio, fourth screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-soundstage-03" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-soundstage-05" aria-label="Next image"></a><a class="lightbox__close" href="#soundstage">Close</a></div>
+<div class="lightbox" id="lb-soundstage-05"><a class="lightbox__scrim" href="#soundstage" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/SoundStage-5.jpg" alt="Soundstage virtual music studio, fifth screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-soundstage-04" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-01" aria-label="Next image"></a><a class="lightbox__close" href="#soundstage">Close</a></div>
+
+<div class="lightbox" id="lb-chord-01"><a class="lightbox__scrim" href="#chord-generator" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-gen-ai-chord-generator-01.jpg" alt="Chord generator, first screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-soundstage-05" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-02" aria-label="Next image"></a><a class="lightbox__close" href="#chord-generator">Close</a></div>
 <div class="lightbox" id="lb-chord-02"><a class="lightbox__scrim" href="#chord-generator" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-gen-ai-chord-generator-02.jpg" alt="Chord generator, second screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-chord-01" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-03" aria-label="Next image"></a><a class="lightbox__close" href="#chord-generator">Close</a></div>
 <div class="lightbox" id="lb-chord-03"><a class="lightbox__scrim" href="#chord-generator" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-gen-ai-chord-generator-03.jpg" alt="Chord generator result with progression grid and refine prompt"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-chord-02" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-04" aria-label="Next image"></a><a class="lightbox__close" href="#chord-generator">Close</a></div>
 <div class="lightbox" id="lb-chord-04"><a class="lightbox__scrim" href="#chord-generator" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-gen-ai-chord-generator-04.jpg" alt="Chord generator, fourth screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-chord-03" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-05" aria-label="Next image"></a><a class="lightbox__close" href="#chord-generator">Close</a></div>
@@ -157,7 +179,7 @@ import '../styles/portfolio-review.css';
 
 <div class="lightbox" id="lb-player-desktop"><a class="lightbox__scrim" href="#audio-players" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-audio-player-desktop.jpg" alt="Desktop audio player with waveform, comments, and track metadata"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-overdub-06" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-player-mobile-01" aria-label="Next image"></a><a class="lightbox__close" href="#audio-players">Close</a></div>
 <div class="lightbox" id="lb-player-mobile-01"><a class="lightbox__scrim" href="#audio-players" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-audio-player-mobile-01.png" alt="Mobile audio player, first screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-player-desktop" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-player-mobile-02" aria-label="Next image"></a><a class="lightbox__close" href="#audio-players">Close</a></div>
-<div class="lightbox" id="lb-player-mobile-02"><a class="lightbox__scrim" href="#audio-players" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-audio-player-mobile-02.png" alt="Mobile audio player, second screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-player-mobile-01" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-chord-01" aria-label="Next image"></a><a class="lightbox__close" href="#audio-players">Close</a></div>
+<div class="lightbox" id="lb-player-mobile-02"><a class="lightbox__scrim" href="#audio-players" aria-label="Close"></a><div class="lightbox__stage"><img fetchpriority="low" src="/images/portfolio-review/Boombox-audio-player-mobile-02.png" alt="Mobile audio player, second screen"></div><a class="lightbox__nav lightbox__nav--prev" href="#lb-player-mobile-01" aria-label="Previous image"></a><a class="lightbox__nav lightbox__nav--next" href="#lb-soundstage-01" aria-label="Next image"></a><a class="lightbox__close" href="#audio-players">Close</a></div>
 
 </body>
 </html>
